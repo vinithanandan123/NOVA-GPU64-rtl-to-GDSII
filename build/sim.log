@@ -1,0 +1,17 @@
+VCD info: dumpfile build/nova_gpu_top.vcd opened for output.
+======================================
+ NOVA-GPU64 Full System Verification
+======================================
+PASS: GPU reached OP_HALT
+FAIL: Lane 0 | VADD got=2 exp=12 | VMUL got=0 exp=24
+FAIL: Lane 1 | VADD got=2 exp=13 | VMUL got=0 exp=26
+FAIL: Lane 2 | VADD got=2 exp=14 | VMUL got=0 exp=28
+FAIL: Lane 3 | VADD got=2 exp=15 | VMUL got=0 exp=30
+FAIL: Lane 4 | VADD got=2 exp=16 | VMUL got=0 exp=32
+FAIL: Lane 5 | VADD got=2 exp=17 | VMUL got=0 exp=34
+FAIL: Lane 6 | VADD got=2 exp=18 | VMUL got=0 exp=36
+FAIL: Lane 7 | VADD got=2 exp=19 | VMUL got=0 exp=38
+--------------------------------------
+PASS = 1 | FAIL = 8
+NOVA-GPU64 FULL SYSTEM: FAIL
+tb/system/tb_nova_gpu_top.sv:123: $finish called at 155000 (1ps)

@@ -1,0 +1,134 @@
+digraph NOVA_GPU64 {
+    graph [
+        label="NOVA-GPU64 | 64-bit Custom SIMD GPU Architecture",
+        labelloc="t",
+        fontsize=22,
+        fontname="Arial Bold",
+        rankdir=TB,
+        nodesep=0.35,
+        ranksep=0.55,
+        pad=0.3,
+        bgcolor="white",
+        splines=ortho
+    ];
+
+    node [
+        shape=box,
+        style="rounded,filled",
+        fontname="Arial",
+        fontsize=10,
+        color="#34495e",
+        fillcolor="#edf2f7",
+        margin="0.15,0.10"
+    ];
+
+    edge [
+        color="#52677d",
+        penwidth=1.4,
+        arrowsize=0.7
+    ];
+
+    TOP [
+        label="NOVA_GPU_TOP\nTop-Level GPU Processor",
+        fillcolor="#cfe2ff",
+        color="#2457a7",
+        penwidth=2,
+        fontsize=14
+    ];
+
+    subgraph cluster_control {
+        label="INSTRUCTION AND CONTROL SUBSYSTEM";
+        color="#5b8db8";
+        style="rounded";
+
+        PC [label="GPU_PC\nProgram Counter"];
+        FETCH [label="GPU_FETCH\nInstruction Fetch"];
+        DEC [label="GPU_DECODER\nInstruction Decode"];
+        SCHED [label="GPU_SCHEDULER\nInstruction Scheduling"];
+        MASK [label="LANE_MASK_CTRL\n8-Lane Enable Control"];
+
+        PC -> FETCH -> DEC -> SCHED -> MASK;
+    }
+
+    subgraph cluster_pipeline {
+        label="5-STAGE PIPELINE CONTROL";
+        color="#a87932";
+        style="rounded";
+
+        IF [label="IF\nInstruction Fetch", fillcolor="#fff0d5"];
+        ID [label="ID\nInstruction Decode", fillcolor="#fff0d5"];
+        EX [label="EX\nExecute", fillcolor="#fff0d5"];
+        MEM [label="MEM\nMemory Access", fillcolor="#fff0d5"];
+        WB [label="WB\nWrite Back", fillcolor="#fff0d5"];
+
+        IF -> ID -> EX -> MEM -> WB;
+        HAZARD [label="Hazard / Stall / Forwarding\nPipeline Controller",
+                fillcolor="#ffe2b8"];
+        HAZARD -> ID [style=dashed];
+        HAZARD -> EX [style=dashed];
+    }
+
+    subgraph cluster_simd {
+        label="8-LANE SIMD EXECUTION ARRAY | 512-BIT TOTAL DATAPATH";
+        color="#29966d";
+        style="rounded";
+
+        PE0 [label="PE0\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+        PE1 [label="PE1\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+        PE2 [label="PE2\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+        PE3 [label="PE3\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+        PE4 [label="PE4\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+        PE5 [label="PE5\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+        PE6 [label="PE6\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+        PE7 [label="PE7\n64-bit ALU\nVector RF: 32 x 64-bit", fillcolor="#d9f5e8"];
+
+        {rank=same; PE0; PE1; PE2; PE3;}
+        {rank=same; PE4; PE5; PE6; PE7;}
+    }
+
+    subgraph cluster_memory {
+        label="MEMORY SUBSYSTEM";
+        color="#8c65a8";
+        style="rounded";
+
+        LSU [label="GPU_LSU\nLoad / Store Unit"];
+        SPAD [label="SCRATCHPAD MEMORY\n16 KB | 8 Banks\n256 x 64-bit per bank",
+              fillcolor="#eadcf7"];
+        LSU -> SPAD;
+    }
+
+    SCALAR [label="SCALAR REGISTER FILE\n16 Registers", fillcolor="#e3e8f2"];
+    MUL [label="PIPELINED MULTIPLIER\n3 Internal Stages", fillcolor="#fce4d6"];
+
+    TOP -> PC;
+    TOP -> IF;
+    TOP -> SCALAR;
+
+    MASK -> PE0;
+    MASK -> PE1;
+    MASK -> PE2;
+    MASK -> PE3;
+    MASK -> PE4;
+    MASK -> PE5;
+    MASK -> PE6;
+    MASK -> PE7;
+
+    EX -> PE0 [style=dashed];
+    EX -> PE1 [style=dashed];
+    EX -> PE2 [style=dashed];
+    EX -> PE3 [style=dashed];
+    EX -> PE4 [style=dashed];
+    EX -> PE5 [style=dashed];
+    EX -> PE6 [style=dashed];
+    EX -> PE7 [style=dashed];
+
+    PE0 -> LSU [style=dashed];
+    PE7 -> LSU [style=dashed];
+    MEM -> LSU;
+    WB -> SCALAR;
+    PE0 -> MUL [style=dashed];
+    MUL -> PE0 [style=dashed];
+
+    {rank=same; PC; IF;}
+    {rank=same; SCALAR; MUL;}
+}

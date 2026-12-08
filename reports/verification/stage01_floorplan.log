@@ -1,0 +1,32 @@
+OpenROAD 26Q4-3-geb752b2f90 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+==========================================================
+ NOVA-GPU64 BACKEND - STAGE 01
+ FLOORPLAN AND IO PLACEMENT
+==========================================================
+
+========== CHECKING INPUT FILES ==========
+FOUND: /home/vinith/vlsi_projects/nova_gpu64/synthesis/nova_gpu_top_sky130.v
+FOUND: /home/vinith/vlsi_projects/nova_gpu64/constraints/nova_gpu_top.sdc
+FOUND: /home/vinith/pdk/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd.tlef
+FOUND: /home/vinith/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+FOUND: /home/vinith/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+========== CHECKING MEMORY MACROS ==========
+No recognizable Sky130 SRAM macro references detected.
+
+========== LOADING SKY130 HD TECHNOLOGY ==========
+Technology LEF: /home/vinith/pdk/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd.tlef
+[INFO ODB-0227] LEF file: /home/vinith/pdk/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+No SITE definition found in /home/vinith/pdk/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd.tlef
+    while executing
+"error "No SITE definition found in $TECH_LEF""
+    invoked from within
+"if {![regexp -nocase {(?m)^\\s*SITE\\s+([^\\s;]+)} \
+    $tech_lef_text -> PLACE_SITE]} {
+    error "No SITE definition found in $TECH_LEF"
+}"
+    (file "physical_design/scripts/01_floorplan_io.tcl" line 128)
