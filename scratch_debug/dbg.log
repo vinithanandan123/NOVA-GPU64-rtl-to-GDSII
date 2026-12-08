@@ -1,0 +1,10 @@
+OpenROAD 26Q4-3-geb752b2f90 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+cannot read file /path/to/sky130_fd_sc_hd__tt_025C_1v80.lib.
+    while executing
+"read_liberty_cmd $filename $corner $min_max $infer_latches "
+    invoked from within
+"read_liberty /path/to/sky130_fd_sc_hd__tt_025C_1v80.lib"
+    (file "dbg.tcl" line 1)

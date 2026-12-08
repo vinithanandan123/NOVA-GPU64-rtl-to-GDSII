@@ -1,0 +1,21 @@
+# NOVA-GPU64 ALU - Sky130 HD Technology Mapping
+
+read_verilog -sv rtl/include/nova_gpu_pkg.sv
+read_verilog -sv rtl/arithmetic/nova_alu.sv
+
+hierarchy -check -top nova_alu
+
+# Generic synthesis without the internal ABC mapping
+synth -top nova_alu -noabc
+
+# Map combinational logic to Sky130 HD standard cells
+abc -liberty /home/vinith/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+clean
+check
+
+# Technology-mapped statistics
+stat -liberty /home/vinith/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# Save a separate mapped netlist
+write_verilog -noattr synthesis/netlist/nova_alu_sky130.v

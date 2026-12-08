@@ -1,0 +1,817 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+169 (git sha1 c09944d8e, GNU /usr/bin/c++ 15.2.0)
+
+-- Executing script file `synthesis/scripts/nova_alu_sky130.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/include/nova_gpu_pkg.sv
+Parsing SystemVerilog input from `rtl/include/nova_gpu_pkg.sv' to AST representation.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/arithmetic/nova_alu.sv
+Parsing SystemVerilog input from `rtl/arithmetic/nova_alu.sv' to AST representation.
+Generating RTLIL representation for module `\nova_alu'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \nova_alu
+
+3.2. Analyzing design hierarchy..
+Top module:  \nova_alu
+Removed 0 unused modules.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \nova_alu
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \nova_alu
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/arithmetic/nova_alu.sv:17$1 in module nova_alu.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 6 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~1 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:87$19'.
+Creating decoders for process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:17$1'.
+     1/4: $1\overflow_flag[0:0]
+     2/4: $1\carry_flag[0:0]
+     3/4: $1\result[63:0]
+     4/4: $1\arithmetic_ext[64:0]
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\nova_alu.\zero_flag' from process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:87$19'.
+No latch inferred for signal `\nova_alu.\negative_flag' from process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:87$19'.
+No latch inferred for signal `\nova_alu.\result' from process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:17$1'.
+No latch inferred for signal `\nova_alu.\carry_flag' from process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:17$1'.
+No latch inferred for signal `\nova_alu.\overflow_flag' from process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:17$1'.
+No latch inferred for signal `\nova_alu.\arithmetic_ext' from process `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:17$1'.
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `nova_alu.$proc$rtl/arithmetic/nova_alu.sv:87$19'.
+Found and cleaned up 1 empty switch in `\nova_alu.$proc$rtl/arithmetic/nova_alu.sv:17$1'.
+Removing empty process `nova_alu.$proc$rtl/arithmetic/nova_alu.sv:17$1'.
+Cleaned up 1 empty switch.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+<suppressed ~5 debug messages>
+
+4.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.4. Executing CHECK pass (checking for obvious problems).
+Checking module nova_alu...
+Found and reported 0 problems.
+
+4.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+Removed 3 unused cells and 18 unused wires.
+<suppressed ~5 debug messages>
+
+4.6. Executing OPT pass (performing simple optimizations).
+
+4.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 35 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Computing hashes of 30 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+<suppressed ~15 debug messages>
+Removed a total of 5 cells.
+
+4.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \nova_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \nova_alu.
+Performed a total of 0 changes.
+
+4.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 30 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+4.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \nova_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \nova_alu.
+Performed a total of 0 changes.
+
+4.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 30 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+4.7. Executing FSM pass (extract and optimize FSM).
+
+4.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+4.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+4.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+4.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+4.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 30 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \nova_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \nova_alu.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 30 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 65) from port A of cell nova_alu.$add$rtl/arithmetic/nova_alu.sv:28$2 ($add).
+Removed top 1 bits (of 65) from port B of cell nova_alu.$add$rtl/arithmetic/nova_alu.sv:28$2 ($add).
+Removed top 1 bits (of 65) from port A of cell nova_alu.$sub$rtl/arithmetic/nova_alu.sv:40$7 ($sub).
+Removed top 1 bits (of 65) from port B of cell nova_alu.$sub$rtl/arithmetic/nova_alu.sv:40$7 ($sub).
+Removed top 1 bits (of 65) from port Y of cell nova_alu.$sub$rtl/arithmetic/nova_alu.sv:40$7 ($sub).
+Removed top 1 bits (of 4) from port B of cell nova_alu.$procmux$49_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell nova_alu.$procmux$50_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell nova_alu.$procmux$51_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell nova_alu.$procmux$52_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell nova_alu.$procmux$53_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell nova_alu.$procmux$54_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell nova_alu.$procmux$55_CMP0 ($eq).
+Removed top 1 bits (of 65) from wire nova_alu.$sub$rtl/arithmetic/nova_alu.sv:40$7_Y.
+
+4.10. Executing PEEPOPT pass (run peephole optimizers).
+
+4.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+4.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module nova_alu:
+  creating $macc model for $sub$rtl/arithmetic/nova_alu.sv:40$7 ($sub).
+  creating $macc model for $add$rtl/arithmetic/nova_alu.sv:28$2 ($add).
+  creating $alu model for $macc $add$rtl/arithmetic/nova_alu.sv:28$2.
+  creating $alu model for $macc $sub$rtl/arithmetic/nova_alu.sv:40$7.
+  creating $alu model for $lt$rtl/arithmetic/nova_alu.sv:73$18 ($lt): merged with $sub$rtl/arithmetic/nova_alu.sv:40$7.
+  creating $alu model for $lt$rtl/arithmetic/nova_alu.sv:69$17 ($lt): merged with $sub$rtl/arithmetic/nova_alu.sv:40$7.
+  creating $alu model for $ge$rtl/arithmetic/nova_alu.sv:45$8 ($ge): merged with $sub$rtl/arithmetic/nova_alu.sv:40$7.
+  creating $alu cell for $sub$rtl/arithmetic/nova_alu.sv:40$7, $lt$rtl/arithmetic/nova_alu.sv:73$18, $lt$rtl/arithmetic/nova_alu.sv:69$17, $ge$rtl/arithmetic/nova_alu.sv:45$8: $auto$alumacc.cc:576:replace_alu$70
+  creating $alu cell for $add$rtl/arithmetic/nova_alu.sv:28$2: $auto$alumacc.cc:576:replace_alu$87
+  created 2 $alu and 0 $macc cells.
+
+4.13. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module nova_alu that may be considered for resource sharing.
+  Analyzing resource sharing options for $shl$rtl/arithmetic/nova_alu.sv:62$15 ($shl):
+    Found 1 activation_patterns using ctrl signal $procmux$51_CMP.
+    No candidates found.
+  Analyzing resource sharing options for $shr$rtl/arithmetic/nova_alu.sv:65$16 ($shr):
+    Found 1 activation_patterns using ctrl signal $procmux$50_CMP.
+    No candidates found.
+
+4.14. Executing OPT pass (performing simple optimizations).
+
+4.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 34 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \nova_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \nova_alu.
+Performed a total of 0 changes.
+
+4.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 34 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+4.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \nova_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \nova_alu.
+Performed a total of 0 changes.
+
+4.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 34 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.14.16. Finished fast OPT passes. (There is nothing left to do.)
+
+4.15. Executing MEMORY pass.
+
+4.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+4.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+4.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.17. Executing OPT pass (performing simple optimizations).
+
+4.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 34 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.17.5. Finished fast OPT passes.
+
+4.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+4.19. Executing OPT pass (performing simple optimizations).
+
+4.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 34 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \nova_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \nova_alu.
+Performed a total of 0 changes.
+
+4.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 34 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Removed a total of 0 cells.
+
+4.19.6. Executing OPT_SHARE pass.
+
+4.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+
+4.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+
+4.19.10. Finished fast OPT passes. (There is nothing left to do.)
+
+4.20. Executing TECHMAP pass (map to technology primitives).
+
+4.20.1. Executing Verilog-2005 frontend: /usr/local/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/local/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+4.20.2. Continuing TECHMAP pass.
+Using template $paramod$f880710029b6e56fdc272865cd0a3010fe99cd13\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$039520c137afc9cd69dd56c3fb11a4e1fbe5f664\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$constmap:586cb701bdbf9cf16b6a426b456e6b3682c970cf$paramod$da1b9d25017ab9fffdd54bedbb1540b15f92e8df\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:586cb701bdbf9cf16b6a426b456e6b3682c970cf$paramod$a38ca63589d5073c040497f4afd2c2746e4720be\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000001000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001000001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000001000000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001000000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~2489 debug messages>
+
+4.21. Executing OPT pass (performing simple optimizations).
+
+4.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module nova_alu.
+<suppressed ~817 debug messages>
+
+4.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\nova_alu'.
+Computing hashes of 3307 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Computing hashes of 3065 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Computing hashes of 3042 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Computing hashes of 3035 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Computing hashes of 3032 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+Computing hashes of 3031 cells of `\nova_alu'.
+Finding duplicate cells in `\nova_alu'.
+<suppressed ~828 debug messages>
+Removed a total of 276 cells.
+
+4.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \nova_alu..
+Removed 0 unused cells and 438 unused wires.
+<suppressed ~1 debug messages>
+
+4.21.5. Finished fast OPT passes.
+
+4.22. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `nova_alu'. Setting top module to nova_alu.
+
+4.22.1. Analyzing design hierarchy..
+Top module:  \nova_alu
+
+4.22.2. Analyzing design hierarchy..
+Top module:  \nova_alu
+Removed 0 unused modules.
+
+4.23. Printing statistics.
+
+=== nova_alu ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1151 wires
+     3366 wire bits
+        8 public wires
+      200 public wire bits
+        8 ports
+      200 port bits
+     3031 cells
+     1008   $_AND_
+      834   $_MUX_
+       83   $_NOT_
+      848   $_OR_
+      258   $_XOR_
+
+4.24. Executing CHECK pass (checking for obvious problems).
+Checking module nova_alu...
+Found and reported 0 problems.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Summary of detected clock domains:
+  3031 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+5.2. Extracting gate netlist of module `\nova_alu' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache-1000/yosys_merged_87e58de9.scl (1 files)
+No matching clock domain found. Not extracting any FF cells.
+
+5.2.1. Executed ABC.
+Extracted 3031 gates and 3164 wires to a netlist network with 132 inputs and 67 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 30 2026 21:59:55)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_87e58de9.scl 
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.2.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:       40
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:      385
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:       26
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a311o_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:       20
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__and4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:       51
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:       40
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       30
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:       38
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       81
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      360
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:       65
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:       47
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      314
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:       55
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:       20
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      271
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o221a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:       30
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o31a_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__o32ai_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__or4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:       59
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       31
+ABC RESULTS:        internal signals:     2965
+ABC RESULTS:           input signals:      132
+ABC RESULTS:          output signals:       67
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 1342 unused wires.
+
+6. Executing CHECK pass (checking for obvious problems).
+Checking module nova_alu...
+Warning: Wire nova_alu.\result [62] is used but has no driver.
+Warning: Wire nova_alu.\result [61] is used but has no driver.
+Warning: Wire nova_alu.\result [60] is used but has no driver.
+Warning: Wire nova_alu.\result [59] is used but has no driver.
+Warning: Wire nova_alu.\result [58] is used but has no driver.
+Warning: Wire nova_alu.\result [57] is used but has no driver.
+Warning: Wire nova_alu.\result [56] is used but has no driver.
+Warning: Wire nova_alu.\result [55] is used but has no driver.
+Warning: Wire nova_alu.\result [54] is used but has no driver.
+Warning: Wire nova_alu.\result [53] is used but has no driver.
+Warning: Wire nova_alu.\result [52] is used but has no driver.
+Warning: Wire nova_alu.\result [51] is used but has no driver.
+Warning: Wire nova_alu.\result [50] is used but has no driver.
+Warning: Wire nova_alu.\result [49] is used but has no driver.
+Warning: Wire nova_alu.\result [48] is used but has no driver.
+Warning: Wire nova_alu.\result [47] is used but has no driver.
+Warning: Wire nova_alu.\result [46] is used but has no driver.
+Warning: Wire nova_alu.\result [45] is used but has no driver.
+Warning: Wire nova_alu.\result [44] is used but has no driver.
+Warning: Wire nova_alu.\result [43] is used but has no driver.
+Warning: Wire nova_alu.\result [42] is used but has no driver.
+Warning: Wire nova_alu.\result [41] is used but has no driver.
+Warning: Wire nova_alu.\result [40] is used but has no driver.
+Warning: Wire nova_alu.\result [39] is used but has no driver.
+Warning: Wire nova_alu.\result [38] is used but has no driver.
+Warning: Wire nova_alu.\result [37] is used but has no driver.
+Warning: Wire nova_alu.\result [36] is used but has no driver.
+Warning: Wire nova_alu.\result [35] is used but has no driver.
+Warning: Wire nova_alu.\result [34] is used but has no driver.
+Warning: Wire nova_alu.\result [33] is used but has no driver.
+Warning: Wire nova_alu.\result [32] is used but has no driver.
+Warning: Wire nova_alu.\result [31] is used but has no driver.
+Warning: Wire nova_alu.\result [30] is used but has no driver.
+Warning: Wire nova_alu.\result [29] is used but has no driver.
+Warning: Wire nova_alu.\result [28] is used but has no driver.
+Warning: Wire nova_alu.\result [27] is used but has no driver.
+Warning: Wire nova_alu.\result [26] is used but has no driver.
+Warning: Wire nova_alu.\result [25] is used but has no driver.
+Warning: Wire nova_alu.\result [24] is used but has no driver.
+Warning: Wire nova_alu.\result [23] is used but has no driver.
+Warning: Wire nova_alu.\result [22] is used but has no driver.
+Warning: Wire nova_alu.\result [21] is used but has no driver.
+Warning: Wire nova_alu.\result [20] is used but has no driver.
+Warning: Wire nova_alu.\result [19] is used but has no driver.
+Warning: Wire nova_alu.\result [18] is used but has no driver.
+Warning: Wire nova_alu.\result [17] is used but has no driver.
+Warning: Wire nova_alu.\result [16] is used but has no driver.
+Warning: Wire nova_alu.\result [15] is used but has no driver.
+Warning: Wire nova_alu.\result [14] is used but has no driver.
+Warning: Wire nova_alu.\result [13] is used but has no driver.
+Warning: Wire nova_alu.\result [12] is used but has no driver.
+Warning: Wire nova_alu.\result [11] is used but has no driver.
+Warning: Wire nova_alu.\result [10] is used but has no driver.
+Warning: Wire nova_alu.\result [9] is used but has no driver.
+Warning: Wire nova_alu.\result [8] is used but has no driver.
+Warning: Wire nova_alu.\result [7] is used but has no driver.
+Warning: Wire nova_alu.\result [6] is used but has no driver.
+Warning: Wire nova_alu.\result [5] is used but has no driver.
+Warning: Wire nova_alu.\result [4] is used but has no driver.
+Warning: Wire nova_alu.\result [3] is used but has no driver.
+Warning: Wire nova_alu.\result [2] is used but has no driver.
+Warning: Wire nova_alu.\result [1] is used but has no driver.
+Warning: Wire nova_alu.\result [0] is used but has no driver.
+Warning: Wire nova_alu.\zero_flag is used but has no driver.
+Warning: Wire nova_alu.\carry_flag is used but has no driver.
+Warning: Wire nova_alu.\overflow_flag is used but has no driver.
+Warning: Wire nova_alu.\negative_flag is used but has no driver.
+Found and reported 67 problems.
+
+7. Printing statistics.
+
+=== nova_alu ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     2169        - wires
+     2361        - wire bits
+        8        - public wires
+      200        - public wire bits
+        8        - ports
+      200        - port bits
+     2228 1.25E+04 cells
+        5   43.792   sky130_fd_sc_hd__a2111oi_0
+        8   70.067   sky130_fd_sc_hd__a211o_1
+       40  300.288   sky130_fd_sc_hd__a211oi_1
+        2   20.019   sky130_fd_sc_hd__a21bo_1
+       10   75.072   sky130_fd_sc_hd__a21boi_0
+       22  165.158   sky130_fd_sc_hd__a21o_1
+      385 1.93E+03   sky130_fd_sc_hd__a21oi_1
+        5   50.048   sky130_fd_sc_hd__a221o_1
+       26  227.718   sky130_fd_sc_hd__a221oi_1
+        2   20.019   sky130_fd_sc_hd__a222oi_1
+        3   26.275   sky130_fd_sc_hd__a22o_1
+        6   45.043   sky130_fd_sc_hd__a22oi_1
+        1    8.758   sky130_fd_sc_hd__a2bb2oi_1
+        5   50.048   sky130_fd_sc_hd__a311o_1
+        3   26.275   sky130_fd_sc_hd__a311oi_1
+       21  131.376   sky130_fd_sc_hd__a31oi_1
+        3   26.275   sky130_fd_sc_hd__a32oi_1
+        1    8.758   sky130_fd_sc_hd__a41oi_1
+       20   125.12   sky130_fd_sc_hd__and2_0
+       10    62.56   sky130_fd_sc_hd__and3_1
+        1    10.01   sky130_fd_sc_hd__and4b_1
+       51  191.434   sky130_fd_sc_hd__clkinv_1
+       23  143.888   sky130_fd_sc_hd__lpflow_inputiso1p_1
+       40   250.24   sky130_fd_sc_hd__lpflow_isobufsrc_1
+       30  300.288   sky130_fd_sc_hd__maj3_1
+       38   427.91   sky130_fd_sc_hd__mux2_1
+       81  810.778   sky130_fd_sc_hd__mux2i_1
+      360 1.35E+03   sky130_fd_sc_hd__nand2_1
+       65   406.64   sky130_fd_sc_hd__nand2b_1
+       47  235.226   sky130_fd_sc_hd__nand3_1
+        1    7.507   sky130_fd_sc_hd__nand3b_1
+        7   43.792   sky130_fd_sc_hd__nand4_1
+        1    8.758   sky130_fd_sc_hd__nand4b_1
+      314  1178.63   sky130_fd_sc_hd__nor2_1
+       16  100.096   sky130_fd_sc_hd__nor2b_1
+       55  275.264   sky130_fd_sc_hd__nor3_1
+        2   15.014   sky130_fd_sc_hd__nor3b_1
+       14   87.584   sky130_fd_sc_hd__nor4_1
+        1    8.758   sky130_fd_sc_hd__o2111ai_1
+        4   40.038   sky130_fd_sc_hd__o211a_1
+       20  150.144   sky130_fd_sc_hd__o211ai_1
+       12   90.086   sky130_fd_sc_hd__o21a_1
+      271 1.36E+03   sky130_fd_sc_hd__o21ai_0
+        1    10.01   sky130_fd_sc_hd__o21ba_1
+        2   15.014   sky130_fd_sc_hd__o21bai_1
+        1   11.261   sky130_fd_sc_hd__o221a_1
+       17  148.893   sky130_fd_sc_hd__o221ai_1
+       30   187.68   sky130_fd_sc_hd__o22ai_1
+        1    8.758   sky130_fd_sc_hd__o2bb2ai_1
+        1    10.01   sky130_fd_sc_hd__o311a_1
+        6    52.55   sky130_fd_sc_hd__o311ai_0
+        3   26.275   sky130_fd_sc_hd__o31a_1
+       12   90.086   sky130_fd_sc_hd__o31ai_1
+        3   26.275   sky130_fd_sc_hd__o32ai_1
+        1    8.758   sky130_fd_sc_hd__o41ai_1
+       14   87.584   sky130_fd_sc_hd__or3_1
+       13   97.594   sky130_fd_sc_hd__or4_1
+        1    10.01   sky130_fd_sc_hd__or4b_1
+       59  516.746   sky130_fd_sc_hd__xnor2_1
+       31   271.51   sky130_fd_sc_hd__xor2_1
+
+   Chip area for module '\nova_alu': 12478.217600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+8. Executing Verilog backend.
+
+8.1. Executing BMUXMAP pass.
+
+8.2. Executing DEMUXMAP pass.
+Dumping module `\nova_alu'.
+
+Warnings: 67 unique messages, 67 total
+End of script. Logfile hash: 68da69ecef, time: 3.29s, user: 1.69s, system: 0.11s, MEM: 77.58 MB peak
+Yosys 0.69+169 (git sha1 c09944d8e, GNU /usr/bin/c++ 15.2.0)
+Time spent: 53% 1x abc (1 sec), 10% 1x techmap (0 sec), ...

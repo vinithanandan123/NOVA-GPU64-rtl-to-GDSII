@@ -1,0 +1,23 @@
+# ==========================================
+# NOVA-GPU64 ALU - Generic Yosys Synthesis
+# ==========================================
+
+# Read SystemVerilog sources
+read_verilog -sv rtl/include/nova_gpu_pkg.sv
+read_verilog -sv rtl/arithmetic/nova_alu.sv
+
+# Check design hierarchy
+hierarchy -check -top nova_alu
+
+# Generic synthesis
+synth -top nova_alu
+
+# Check synthesized design
+check
+
+# Print cell statistics
+stat
+
+# Generate synthesized netlists
+write_verilog -noattr synthesis/netlist/nova_alu_synth.v
+write_json synthesis/netlist/nova_alu_synth.json

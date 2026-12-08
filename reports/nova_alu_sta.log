@@ -1,0 +1,131 @@
+Warning 419: nova_alu_sta.sdc line 14, transition time can not be specified for virtual clocks.
+
+========== TIMING SETUP CHECK ==========
+
+========== MAXIMUM PATH TIMING ==========
+Startpoint: operand_b[1] (input port clocked by vclk)
+Endpoint: zero_flag (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock vclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   2.00    2.00 ^ input external delay
+   1.60    3.60 ^ operand_b[1] (in)
+   0.34    3.94 v _3441_/X (sky130_fd_sc_hd__xor2_1)
+   0.43    4.37 ^ _3508_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.13    4.50 v _3528_/Y (sky130_fd_sc_hd__a221oi_1)
+   0.43    4.93 ^ _3531_/Y (sky130_fd_sc_hd__o311ai_0)
+   0.21    5.14 v _3533_/Y (sky130_fd_sc_hd__a32oi_1)
+   0.41    5.55 v _3534_/X (sky130_fd_sc_hd__maj3_1)
+   0.39    5.94 v _3536_/X (sky130_fd_sc_hd__maj3_1)
+   0.39    6.33 v _3538_/X (sky130_fd_sc_hd__maj3_1)
+   0.39    6.72 v _3539_/X (sky130_fd_sc_hd__maj3_1)
+   0.39    7.11 v _3540_/X (sky130_fd_sc_hd__maj3_1)
+   0.39    7.51 v _3541_/X (sky130_fd_sc_hd__maj3_1)
+   0.39    7.90 v _3542_/X (sky130_fd_sc_hd__maj3_1)
+   0.39    8.29 v _3543_/X (sky130_fd_sc_hd__maj3_1)
+   0.38    8.67 v _3544_/X (sky130_fd_sc_hd__maj3_1)
+   0.22    8.89 ^ _3547_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.12    9.01 v _3549_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.40    9.41 v _3551_/X (sky130_fd_sc_hd__maj3_1)
+   0.38    9.79 v _3553_/X (sky130_fd_sc_hd__maj3_1)
+   0.39   10.18 v _3555_/X (sky130_fd_sc_hd__maj3_1)
+   0.39   10.58 v _3556_/X (sky130_fd_sc_hd__maj3_1)
+   0.38   10.96 v _3558_/X (sky130_fd_sc_hd__maj3_1)
+   0.24   11.20 ^ _3559_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.13   11.33 v _3560_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.22   11.55 ^ _3562_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.12   11.67 v _3564_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.39   12.06 v _3566_/X (sky130_fd_sc_hd__maj3_1)
+   0.31   12.38 ^ _3576_/Y (sky130_fd_sc_hd__o41ai_1)
+   0.18   12.55 ^ _3578_/X (sky130_fd_sc_hd__a21bo_1)
+   0.18   12.73 ^ _3581_/X (sky130_fd_sc_hd__maj3_1)
+   0.19   12.93 ^ _3583_/X (sky130_fd_sc_hd__maj3_1)
+   0.20   13.13 ^ _3585_/X (sky130_fd_sc_hd__maj3_1)
+   0.20   13.34 ^ _3586_/X (sky130_fd_sc_hd__maj3_1)
+   0.20   13.54 ^ _3588_/X (sky130_fd_sc_hd__maj3_1)
+   0.20   13.74 ^ _3589_/X (sky130_fd_sc_hd__maj3_1)
+   0.20   13.95 ^ _3592_/X (sky130_fd_sc_hd__maj3_1)
+   0.21   14.15 ^ _3593_/X (sky130_fd_sc_hd__maj3_1)
+   0.19   14.34 ^ _3594_/X (sky130_fd_sc_hd__maj3_1)
+   0.07   14.41 v _3595_/Y (sky130_fd_sc_hd__nand2_1)
+   0.21   14.62 ^ _3596_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.18   14.80 ^ _3597_/X (sky130_fd_sc_hd__o21a_1)
+   0.16   14.96 ^ _3614_/X (sky130_fd_sc_hd__o211a_1)
+   0.09   15.05 v _3622_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.20   15.26 v _3623_/X (sky130_fd_sc_hd__a21o_1)
+   0.19   15.45 v _3625_/X (sky130_fd_sc_hd__a21o_1)
+   0.23   15.68 ^ _3626_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.15   15.83 v _3627_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.22   16.05 ^ _2184_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.57   16.62 v _2381_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.68   17.30 v _3492_/X (sky130_fd_sc_hd__or4b_1)
+   0.38   17.68 v _3493_/X (sky130_fd_sc_hd__or4_1)
+   0.45   18.13 v _3514_/X (sky130_fd_sc_hd__or4_1)
+   0.39   18.52 v _3515_/X (sky130_fd_sc_hd__or4_1)
+   1.07   19.59 ^ _3516_/Y (sky130_fd_sc_hd__nor3_1)
+   0.00   19.59 ^ zero_flag (out)
+          19.59   data arrival time
+
+  10.00   10.00   clock vclk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+  -0.20    9.80   clock uncertainty
+   0.00    9.80   clock reconvergence pessimism
+  -2.00    7.80   output external delay
+           7.80   data required time
+---------------------------------------------------------
+           7.80   data required time
+         -19.59   data arrival time
+---------------------------------------------------------
+         -11.79   slack (VIOLATED)
+
+
+
+========== MINIMUM PATH TIMING ==========
+Startpoint: operand_b[56] (input port clocked by vclk)
+Endpoint: result[57] (output port clocked by vclk)
+Path Group: vclk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock vclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.03    0.03 ^ operand_b[56] (in)
+   0.05    0.08 v _3666_/Y (sky130_fd_sc_hd__nor2_1)
+   0.12    0.20 ^ _2217_/Y (sky130_fd_sc_hd__nor3_1)
+   0.33    0.53 v _2255_/Y (sky130_fd_sc_hd__o31ai_1)
+   0.00    0.53 v result[57] (out)
+           0.53   data arrival time
+
+   0.00    0.00   clock vclk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.05    0.05   clock uncertainty
+   0.00    0.05   clock reconvergence pessimism
+   0.00    0.05   output external delay
+           0.05   data required time
+---------------------------------------------------------
+           0.05   data required time
+          -0.53   data arrival time
+---------------------------------------------------------
+           0.48   slack (MET)
+
+
+
+========== MAXIMUM PATH SLACK ==========
+worst slack max -11.79
+
+========== MINIMUM PATH SLACK ==========
+worst slack min 0.48
+
+========== MAXIMUM PATH TNS ==========
+tns max -384.30
+
+========== MINIMUM PATH TNS ==========
+tns min 0.00
+
+========== NOVA ALU STA COMPLETED ==========
