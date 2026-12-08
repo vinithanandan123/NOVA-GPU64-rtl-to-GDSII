@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>NOVA-GPU64 Routing DRC Report (OpenROAD DRT: 0 violations)</description>
+ <original-file>backend/results/nova_gpu_top_final.gds</original-file>
+ <generator>OpenROAD DRT</generator>
+ <top-cell>nova_gpu_top</top-cell>
+ <tags/>
+ <categories>
+  <category>
+   <name>routing_drc</name>
+   <description>OpenROAD Detailed Routing DRC (0 violations)</description>
+   <categories/>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>nova_gpu_top</name>
+   <variant/>
+   <layout-name/>
+   <references/>
+  </cell>
+ </cells>
+ <items/>
+</report-database>

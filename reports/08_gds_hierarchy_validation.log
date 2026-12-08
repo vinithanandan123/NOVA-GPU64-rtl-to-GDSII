@@ -1,0 +1,26 @@
+========== LOAD GDS ==========
+GDS DBU: 0.001
+GDS cells: 124
+PASS: Top cell found: nova_gpu_top
+Top-cell bounding box: (0,0;2417760,2417760)
+
+========== GDS TOP-LEVEL INSTANCES ==========
+Direct top-level instances: 820472
+Unique referenced master cells: 123
+
+========== PARSE DEF COMPONENTS ==========
+DEF component instances: 820472
+Unique DEF master cells: 123
+
+========== MASTER CELL COMPARISON ==========
+PASS: Every DEF component master is referenced in GDS
+
+========== INSTANCE COUNT COMPARISON ==========
+DEF instances: 820472
+GDS direct instances: 820472
+PASS: Top-level instance counts match
+
+========== GDS TOP CELLS ==========
+nova_gpu_top
+
+========== VALIDATION FINISHED ==========

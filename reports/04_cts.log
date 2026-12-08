@@ -1,0 +1,391 @@
+OpenROAD 26Q4-3-geb752b2f90 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 29585 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 3 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 29585.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 21 and max clustering diameter of 332.
+[INFO CTS-0019]  Total number of sinks after clustering: 1983.
+[INFO CTS-0024]  Normalized sink region: [(8.16788, 2.71195), (174.559, 175.194)].
+[INFO CTS-0025]     Width:  166.3911.
+[INFO CTS-0026]     Height: 172.4817.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 992
+    Sub-region size: 166.3911 X 86.2408
+[INFO CTS-0034]     Segment length (rounded): 44.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 496
+    Sub-region size: 83.1955 X 86.2408
+[INFO CTS-0034]     Segment length (rounded): 42.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 248
+    Sub-region size: 83.1955 X 43.1204
+[INFO CTS-0034]     Segment length (rounded): 22.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 124
+    Sub-region size: 41.5978 X 43.1204
+[INFO CTS-0034]     Segment length (rounded): 20.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 62
+    Sub-region size: 41.5978 X 21.5602
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 31
+    Sub-region size: 20.7989 X 21.5602
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 7
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 20.7989 X 10.7801
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 8
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 10.3994 X 10.7801
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (3148.795 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1983.
+[INFO CTS-0018]     Created 2298 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 8.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 8.
+[INFO CTS-0015]     Created 2298 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:4, 4:16, 5:19, 6:38, 7:72, 8:75, 9:73, 10:41, 11:29, 12:65, 13:176, 14:348, 15:475, 16:375, 17:257, 18:109, 19:58, 20:8, 21:1..
+[INFO CTS-0017]     Max level of the clock tree: 8.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 31462
+[INFO CTS-0100]  Leaf buffers 1983
+[INFO CTS-0101]  Average sink wire length 3383.05 um
+[INFO CTS-0102]  Path depth 7 - 8
+[INFO CTS-0207]  Dummy loads inserted 1877
+[INFO CTS-0500] Runtime: 10.50s
+[INFO RSZ-0058] Using max wire length 3149um.
+[INFO DPL-0006] Core area: 5644994.00 um^2
+[INFO DPL-0007] Movable instances area: 2112402.21 um^2
+[INFO DPL-0008] Fixed instances area within core: 100706.59 um^2
+[INFO DPL-0009] Utilization: 39.2%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 275995 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       6231 |      1012 |      5216
+        1 |         20 |         4 |        16
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 3.11s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves               66662
+total displacement      20691.5 u
+average displacement        0.1 u
+max displacement           17.9 u
+original HPWL         7858007.7 u
+legalized HPWL        7863792.6 u
+delta HPWL                    0 %
+
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 89 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 89 out of 89 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -3.026 |      -94.9 |     89 | _19744_/D
+     225* |       0 |     129 |        4 |      0 |     0 |    +0.0% |   -0.270 |       -0.4 |     89 | _19744_/D
+    final |       0 |     138 |        4 |      0 |     0 |    +0.0% |   -0.059 |       -0.1 |      1 | _19744_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 4 buffers.
+[INFO RSZ-0051] Resized 138 instances: 138 up, 0 up match, 0 down, 0 VT
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 85.35s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.36s
+[INFO DPL-0006] Core area: 5644994.00 um^2
+[INFO DPL-0007] Movable instances area: 2112628.68 um^2
+[INFO DPL-0008] Fixed instances area within core: 100706.59 um^2
+[INFO DPL-0009] Utilization: 39.2%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 275999 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         54 |        14 |        40
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 1.91s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                 868
+total displacement         72.8 u
+average displacement        0.0 u
+max displacement            8.9 u
+original HPWL         7863800.7 u
+legalized HPWL        7863840.1 u
+delta HPWL                    0 %
+
+================ POST-CTS CLOCK SKEW ================
+Clock clk
+   1.53 source latency _20023_/CLK ^
+  -1.42 target latency u_simd/gen_lane[0].u_pe/u_mul/_20873_/CLK ^
+   0.00 CRPR
+--------------
+   0.11 setup skew
+
+================ POST-CTS WNS / TNS =================
+wns max -0.05
+tns max -0.05
+================ WORST SETUP (MAX) ==================
+[WARNING STA-0168] unknown field nets.
+Startpoint: _20004_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _19744_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     1.474    1.474   clock network delay (propagated)
+            0.066    0.000    1.474 ^ _20004_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.019    0.096    0.360    1.833 v _20004_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.096    0.001    1.834 v u_haz_fwd/_082_/A (sky130_fd_sc_hd__or4_1)
+   0.002    0.076    0.514    2.349 v u_haz_fwd/_082_/X (sky130_fd_sc_hd__or4_1)
+            0.076    0.000    2.349 v u_haz_fwd/_093_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.006    0.218    0.212    2.560 ^ u_haz_fwd/_093_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.218    0.000    2.560 ^ u_haz_fwd/_052_/A (sky130_fd_sc_hd__nor4_1)
+   0.008    0.083    0.118    2.678 v u_haz_fwd/_052_/Y (sky130_fd_sc_hd__nor4_1)
+            0.083    0.000    2.678 v u_haz_fwd/_063_/A (sky130_fd_sc_hd__nor3_1)
+   0.005    0.195    0.223    2.901 ^ u_haz_fwd/_063_/Y (sky130_fd_sc_hd__nor3_1)
+            0.195    0.000    2.901 ^ _15962_/SLEEP (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.005    0.060    0.082    2.983 v _15962_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+            0.060    0.000    2.983 v rebuffer4441/A (sky130_fd_sc_hd__buf_6)
+   0.053    0.060    0.153    3.136 v rebuffer4441/X (sky130_fd_sc_hd__buf_6)
+            0.065    0.014    3.150 v wire1213/A (sky130_fd_sc_hd__buf_8)
+   0.076    0.060    0.157    3.307 v wire1213/X (sky130_fd_sc_hd__buf_8)
+            0.083    0.028    3.336 v wire1212/A (sky130_fd_sc_hd__buf_8)
+   0.077    0.062    0.164    3.500 v wire1212/X (sky130_fd_sc_hd__buf_8)
+            0.084    0.028    3.528 v load_slew1209/A (sky130_fd_sc_hd__clkbuf_8)
+   0.052    0.070    0.189    3.716 v load_slew1209/X (sky130_fd_sc_hd__clkbuf_8)
+            0.071    0.007    3.724 v _16184_/A (sky130_fd_sc_hd__nor2_1)
+   0.024    0.432    0.367    4.091 ^ _16184_/Y (sky130_fd_sc_hd__nor2_1)
+            0.432    0.003    4.094 ^ fanout1110/A (sky130_fd_sc_hd__buf_8)
+   0.271    0.428    0.428    4.521 ^ fanout1110/X (sky130_fd_sc_hd__buf_8)
+            0.432    0.033    4.554 ^ fanout1101/A (sky130_fd_sc_hd__buf_8)
+   0.381    0.593    0.486    5.041 ^ fanout1101/X (sky130_fd_sc_hd__buf_8)
+            0.593    0.002    5.042 ^ fanout1100/A (sky130_fd_sc_hd__buf_8)
+   0.334    0.525    0.476    5.519 ^ fanout1100/X (sky130_fd_sc_hd__buf_8)
+            0.538    0.065    5.583 ^ _09137_/B (sky130_fd_sc_hd__nand2_1)
+   0.013    0.156    0.209    5.792 v _09137_/Y (sky130_fd_sc_hd__nand2_1)
+            0.156    0.001    5.793 v _09139_/A (sky130_fd_sc_hd__nand2_1)
+   0.058    0.516    0.436    6.229 ^ _09139_/Y (sky130_fd_sc_hd__nand2_1)
+            0.516    0.013    6.242 ^ u_simd/gen_lane[4].u_pe/fanout1072/A (sky130_fd_sc_hd__clkbuf_4)
+   0.113    0.340    0.464    6.706 ^ u_simd/gen_lane[4].u_pe/fanout1072/X (sky130_fd_sc_hd__clkbuf_4)
+            0.340    0.000    6.706 ^ u_simd/gen_lane[4].u_pe/fanout1070/A (sky130_fd_sc_hd__buf_4)
+   0.177    0.481    0.482    7.188 ^ u_simd/gen_lane[4].u_pe/fanout1070/X (sky130_fd_sc_hd__buf_4)
+            0.481    0.001    7.189 ^ u_simd/gen_lane[4].u_pe/fanout1069/A (sky130_fd_sc_hd__buf_2)
+   0.101    0.487    0.519    7.708 ^ u_simd/gen_lane[4].u_pe/fanout1069/X (sky130_fd_sc_hd__buf_2)
+            0.487    0.006    7.714 ^ u_simd/gen_lane[4].u_pe/fanout1067/A (sky130_fd_sc_hd__clkbuf_4)
+   0.152    0.449    0.535    8.249 ^ u_simd/gen_lane[4].u_pe/fanout1067/X (sky130_fd_sc_hd__clkbuf_4)
+            0.449    0.000    8.249 ^ u_simd/gen_lane[4].u_pe/u_alu/_3523_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.008    0.213    0.256    8.505 ^ u_simd/gen_lane[4].u_pe/u_alu/_3523_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+            0.213    0.000    8.505 ^ u_simd/gen_lane[4].u_pe/u_alu/_3525_/C (sky130_fd_sc_hd__maj3_1)
+   0.013    0.145    0.278    8.783 ^ u_simd/gen_lane[4].u_pe/u_alu/_3525_/X (sky130_fd_sc_hd__maj3_1)
+            0.145    0.000    8.783 ^ u_simd/gen_lane[4].u_pe/u_alu/_3528_/B2 (sky130_fd_sc_hd__o221ai_1)
+   0.007    0.213    0.158    8.941 v u_simd/gen_lane[4].u_pe/u_alu/_3528_/Y (sky130_fd_sc_hd__o221ai_1)
+            0.213    0.000    8.941 v u_simd/gen_lane[4].u_pe/u_alu/_3531_/A3 (sky130_fd_sc_hd__a311oi_1)
+   0.008    0.370    0.435    9.376 ^ u_simd/gen_lane[4].u_pe/u_alu/_3531_/Y (sky130_fd_sc_hd__a311oi_1)
+            0.370    0.000    9.376 ^ u_simd/gen_lane[4].u_pe/u_alu/_3533_/A3 (sky130_fd_sc_hd__o32ai_1)
+   0.007    0.278    0.161    9.537 v u_simd/gen_lane[4].u_pe/u_alu/_3533_/Y (sky130_fd_sc_hd__o32ai_1)
+            0.278    0.000    9.537 v u_simd/gen_lane[4].u_pe/u_alu/_3535_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.093    0.468   10.005 v u_simd/gen_lane[4].u_pe/u_alu/_3535_/X (sky130_fd_sc_hd__maj3_1)
+            0.093    0.000   10.005 v u_simd/gen_lane[4].u_pe/u_alu/_3537_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.091    0.396   10.400 v u_simd/gen_lane[4].u_pe/u_alu/_3537_/X (sky130_fd_sc_hd__maj3_1)
+            0.091    0.000   10.400 v u_simd/gen_lane[4].u_pe/u_alu/_3540_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.093    0.398   10.799 v u_simd/gen_lane[4].u_pe/u_alu/_3540_/X (sky130_fd_sc_hd__maj3_1)
+            0.093    0.000   10.799 v u_simd/gen_lane[4].u_pe/u_alu/_3542_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.008    0.198    0.225   11.024 ^ u_simd/gen_lane[4].u_pe/u_alu/_3542_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.198    0.000   11.024 ^ u_simd/gen_lane[4].u_pe/u_alu/_3543_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.008    0.127    0.153   11.177 v u_simd/gen_lane[4].u_pe/u_alu/_3543_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.127    0.000   11.177 v u_simd/gen_lane[4].u_pe/u_alu/_3545_/C (sky130_fd_sc_hd__maj3_1)
+   0.007    0.088    0.399   11.576 v u_simd/gen_lane[4].u_pe/u_alu/_3545_/X (sky130_fd_sc_hd__maj3_1)
+            0.088    0.000   11.576 v u_simd/gen_lane[4].u_pe/u_alu/_3546_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.008    0.196    0.221   11.797 ^ u_simd/gen_lane[4].u_pe/u_alu/_3546_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.196    0.000   11.797 ^ u_simd/gen_lane[4].u_pe/u_alu/_3547_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.008    0.136    0.152   11.949 v u_simd/gen_lane[4].u_pe/u_alu/_3547_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.136    0.000   11.949 v u_simd/gen_lane[4].u_pe/u_alu/_3548_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.009    0.222    0.254   12.203 ^ u_simd/gen_lane[4].u_pe/u_alu/_3548_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.222    0.000   12.203 ^ u_simd/gen_lane[4].u_pe/u_alu/_3550_/C (sky130_fd_sc_hd__maj3_1)
+   0.007    0.108    0.240   12.444 ^ u_simd/gen_lane[4].u_pe/u_alu/_3550_/X (sky130_fd_sc_hd__maj3_1)
+            0.108    0.000   12.444 ^ u_simd/gen_lane[4].u_pe/u_alu/_3551_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.007    0.124    0.126   12.570 v u_simd/gen_lane[4].u_pe/u_alu/_3551_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.124    0.000   12.570 v u_simd/gen_lane[4].u_pe/u_alu/_3553_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.007    0.187    0.225   12.795 ^ u_simd/gen_lane[4].u_pe/u_alu/_3553_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.187    0.000   12.795 ^ u_simd/gen_lane[4].u_pe/u_alu/_3554_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.010    0.150    0.167   12.963 v u_simd/gen_lane[4].u_pe/u_alu/_3554_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.150    0.000   12.963 v u_simd/gen_lane[4].u_pe/u_alu/_3556_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.097    0.424   13.386 v u_simd/gen_lane[4].u_pe/u_alu/_3556_/X (sky130_fd_sc_hd__maj3_1)
+            0.097    0.000   13.386 v u_simd/gen_lane[4].u_pe/u_alu/_3558_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.098    0.407   13.793 v u_simd/gen_lane[4].u_pe/u_alu/_3558_/X (sky130_fd_sc_hd__maj3_1)
+            0.098    0.000   13.793 v u_simd/gen_lane[4].u_pe/u_alu/_3559_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.094    0.400   14.194 v u_simd/gen_lane[4].u_pe/u_alu/_3559_/X (sky130_fd_sc_hd__maj3_1)
+            0.094    0.000   14.194 v u_simd/gen_lane[4].u_pe/u_alu/_3561_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.098    0.406   14.599 v u_simd/gen_lane[4].u_pe/u_alu/_3561_/X (sky130_fd_sc_hd__maj3_1)
+            0.098    0.000   14.600 v u_simd/gen_lane[4].u_pe/u_alu/_3562_/C (sky130_fd_sc_hd__maj3_1)
+   0.007    0.087    0.390   14.989 v u_simd/gen_lane[4].u_pe/u_alu/_3562_/X (sky130_fd_sc_hd__maj3_1)
+            0.087    0.000   14.989 v u_simd/gen_lane[4].u_pe/u_alu/_3564_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.009    0.227    0.246   15.236 ^ u_simd/gen_lane[4].u_pe/u_alu/_3564_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.227    0.000   15.236 ^ u_simd/gen_lane[4].u_pe/u_alu/_3565_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.115    0.259   15.495 ^ u_simd/gen_lane[4].u_pe/u_alu/_3565_/X (sky130_fd_sc_hd__maj3_1)
+            0.115    0.000   15.495 ^ u_simd/gen_lane[4].u_pe/u_alu/_3566_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.110    0.222   15.717 ^ u_simd/gen_lane[4].u_pe/u_alu/_3566_/X (sky130_fd_sc_hd__maj3_1)
+            0.110    0.000   15.717 ^ u_simd/gen_lane[4].u_pe/u_alu/_3567_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.100    0.212   15.929 ^ u_simd/gen_lane[4].u_pe/u_alu/_3567_/X (sky130_fd_sc_hd__maj3_1)
+            0.100    0.000   15.929 ^ u_simd/gen_lane[4].u_pe/u_alu/_3569_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.008    0.134    0.132   16.062 v u_simd/gen_lane[4].u_pe/u_alu/_3569_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.134    0.000   16.062 v u_simd/gen_lane[4].u_pe/u_alu/_3574_/B2 (sky130_fd_sc_hd__a221oi_1)
+   0.007    0.382    0.383   16.445 ^ u_simd/gen_lane[4].u_pe/u_alu/_3574_/Y (sky130_fd_sc_hd__a221oi_1)
+            0.382    0.000   16.445 ^ u_simd/gen_lane[4].u_pe/u_alu/_3577_/A3 (sky130_fd_sc_hd__o32ai_1)
+   0.009    0.155    0.173   16.618 v u_simd/gen_lane[4].u_pe/u_alu/_3577_/Y (sky130_fd_sc_hd__o32ai_1)
+            0.155    0.000   16.618 v u_simd/gen_lane[4].u_pe/u_alu/_3578_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.095    0.423   17.041 v u_simd/gen_lane[4].u_pe/u_alu/_3578_/X (sky130_fd_sc_hd__maj3_1)
+            0.095    0.000   17.041 v u_simd/gen_lane[4].u_pe/u_alu/_3579_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.092    0.396   17.437 v u_simd/gen_lane[4].u_pe/u_alu/_3579_/X (sky130_fd_sc_hd__maj3_1)
+            0.092    0.000   17.437 v u_simd/gen_lane[4].u_pe/u_alu/_3580_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.094    0.399   17.835 v u_simd/gen_lane[4].u_pe/u_alu/_3580_/X (sky130_fd_sc_hd__maj3_1)
+            0.094    0.000   17.835 v u_simd/gen_lane[4].u_pe/u_alu/_3581_/C (sky130_fd_sc_hd__maj3_1)
+   0.010    0.100    0.408   18.243 v u_simd/gen_lane[4].u_pe/u_alu/_3581_/X (sky130_fd_sc_hd__maj3_1)
+            0.100    0.000   18.244 v u_simd/gen_lane[4].u_pe/u_alu/_3585_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.094    0.401   18.644 v u_simd/gen_lane[4].u_pe/u_alu/_3585_/X (sky130_fd_sc_hd__maj3_1)
+            0.094    0.000   18.644 v u_simd/gen_lane[4].u_pe/u_alu/_3586_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.009    0.224    0.241   18.885 ^ u_simd/gen_lane[4].u_pe/u_alu/_3586_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.224    0.000   18.886 ^ u_simd/gen_lane[4].u_pe/u_alu/_3587_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.109    0.246   19.131 ^ u_simd/gen_lane[4].u_pe/u_alu/_3587_/X (sky130_fd_sc_hd__maj3_1)
+            0.109    0.000   19.131 ^ u_simd/gen_lane[4].u_pe/u_alu/_3588_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.010    0.157    0.149   19.280 v u_simd/gen_lane[4].u_pe/u_alu/_3588_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.157    0.000   19.281 v u_simd/gen_lane[4].u_pe/u_alu/_3589_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.096    0.425   19.705 v u_simd/gen_lane[4].u_pe/u_alu/_3589_/X (sky130_fd_sc_hd__maj3_1)
+            0.096    0.000   19.705 v u_simd/gen_lane[4].u_pe/u_alu/_3590_/C (sky130_fd_sc_hd__maj3_1)
+   0.013    0.114    0.424   20.129 v u_simd/gen_lane[4].u_pe/u_alu/_3590_/X (sky130_fd_sc_hd__maj3_1)
+            0.114    0.001   20.130 v u_simd/gen_lane[4].u_pe/u_alu/_3591_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.010    0.237    0.263   20.393 ^ u_simd/gen_lane[4].u_pe/u_alu/_3591_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.237    0.000   20.393 ^ u_simd/gen_lane[4].u_pe/u_alu/_3593_/C (sky130_fd_sc_hd__maj3_1)
+   0.006    0.098    0.240   20.633 ^ u_simd/gen_lane[4].u_pe/u_alu/_3593_/X (sky130_fd_sc_hd__maj3_1)
+            0.098    0.000   20.633 ^ u_simd/gen_lane[4].u_pe/u_alu/_3596_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.008    0.137    0.127   20.760 v u_simd/gen_lane[4].u_pe/u_alu/_3596_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.137    0.000   20.760 v u_simd/gen_lane[4].u_pe/u_alu/_3597_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.099    0.412   21.172 v u_simd/gen_lane[4].u_pe/u_alu/_3597_/X (sky130_fd_sc_hd__maj3_1)
+            0.099    0.000   21.172 v u_simd/gen_lane[4].u_pe/u_alu/_3599_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.098    0.405   21.577 v u_simd/gen_lane[4].u_pe/u_alu/_3599_/X (sky130_fd_sc_hd__maj3_1)
+            0.098    0.000   21.577 v u_simd/gen_lane[4].u_pe/u_alu/_3600_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.095    0.396   21.973 v u_simd/gen_lane[4].u_pe/u_alu/_3600_/X (sky130_fd_sc_hd__maj3_1)
+            0.095    0.000   21.973 v u_simd/gen_lane[4].u_pe/u_alu/_3601_/C (sky130_fd_sc_hd__maj3_1)
+   0.015    0.126    0.435   22.408 v u_simd/gen_lane[4].u_pe/u_alu/_3601_/X (sky130_fd_sc_hd__maj3_1)
+            0.126    0.001   22.409 v u_simd/gen_lane[4].u_pe/u_alu/_3603_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.098    0.415   22.824 v u_simd/gen_lane[4].u_pe/u_alu/_3603_/X (sky130_fd_sc_hd__maj3_1)
+            0.098    0.000   22.824 v u_simd/gen_lane[4].u_pe/u_alu/_3604_/C (sky130_fd_sc_hd__maj3_1)
+   0.009    0.098    0.407   23.231 v u_simd/gen_lane[4].u_pe/u_alu/_3604_/X (sky130_fd_sc_hd__maj3_1)
+            0.098    0.000   23.231 v u_simd/gen_lane[4].u_pe/u_alu/_3607_/C (sky130_fd_sc_hd__maj3_1)
+   0.008    0.091    0.397   23.628 v u_simd/gen_lane[4].u_pe/u_alu/_3607_/X (sky130_fd_sc_hd__maj3_1)
+            0.091    0.000   23.628 v u_simd/gen_lane[4].u_pe/u_alu/_3621_/A2 (sky130_fd_sc_hd__a41oi_1)
+   0.013    0.354    0.352   23.980 ^ u_simd/gen_lane[4].u_pe/u_alu/_3621_/Y (sky130_fd_sc_hd__a41oi_1)
+            0.354    0.000   23.980 ^ u_simd/gen_lane[4].u_pe/u_alu/_3635_/A3 (sky130_fd_sc_hd__o41ai_1)
+   0.009    0.110    0.174   24.154 v u_simd/gen_lane[4].u_pe/u_alu/_3635_/Y (sky130_fd_sc_hd__o41ai_1)
+            0.110    0.000   24.155 v u_simd/gen_lane[4].u_pe/u_alu/_3636_/C (sky130_fd_sc_hd__maj3_1)
+   0.012    0.110    0.423   24.578 v u_simd/gen_lane[4].u_pe/u_alu/_3636_/X (sky130_fd_sc_hd__maj3_1)
+            0.110    0.000   24.578 v u_simd/gen_lane[4].u_pe/u_alu/_3641_/A3 (sky130_fd_sc_hd__a311oi_1)
+   0.014    0.540    0.531   25.108 ^ u_simd/gen_lane[4].u_pe/u_alu/_3641_/Y (sky130_fd_sc_hd__a311oi_1)
+            0.540    0.000   25.109 ^ u_simd/gen_lane[4].u_pe/u_alu/_3651_/A1 (sky130_fd_sc_hd__o31ai_1)
+   0.011    0.150    0.229   25.337 v u_simd/gen_lane[4].u_pe/u_alu/_3651_/Y (sky130_fd_sc_hd__o31ai_1)
+            0.150    0.000   25.337 v u_simd/gen_lane[4].u_pe/u_alu/_4133_/A3 (sky130_fd_sc_hd__o41ai_1)
+   0.003    0.362    0.338   25.675 ^ u_simd/gen_lane[4].u_pe/u_alu/_4133_/Y (sky130_fd_sc_hd__o41ai_1)
+            0.362    0.000   25.675 ^ u_simd/gen_lane[4].u_pe/u_alu/_4134_/B1 (sky130_fd_sc_hd__a41o_1)
+   0.035    0.333    0.351   26.026 ^ u_simd/gen_lane[4].u_pe/u_alu/_4134_/X (sky130_fd_sc_hd__a41o_1)
+            0.333    0.005   26.031 ^ u_simd/gen_lane[4].u_pe/_094_/A0 (sky130_fd_sc_hd__mux2i_1)
+   0.003    0.146    0.120   26.151 v u_simd/gen_lane[4].u_pe/_094_/Y (sky130_fd_sc_hd__mux2i_1)
+            0.146    0.000   26.151 v u_simd/gen_lane[4].u_pe/_095_/SLEEP (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.002    0.079    0.131   26.282 ^ u_simd/gen_lane[4].u_pe/_095_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+            0.079    0.000   26.282 ^ _10562_/A (sky130_fd_sc_hd__and2_0)
+   0.005    0.105    0.149   26.431 ^ _10562_/X (sky130_fd_sc_hd__and2_0)
+            0.105    0.000   26.431 ^ _19744_/D (sky130_fd_sc_hd__dfxtp_1)
+                             26.431   data arrival time
+
+                    25.000   25.000   clock clk (rise edge)
+                     1.442   26.442   clock network delay (propagated)
+                     0.000   26.442   clock reconvergence pessimism
+                             26.442 ^ _19744_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.065   26.377   library setup time
+                             26.377   data required time
+---------------------------------------------------------------------------
+                             26.377   data required time
+                            -26.431   data arrival time
+---------------------------------------------------------------------------
+                             -0.054   slack (VIOLATED)
+
+
+================ WORST HOLD (MIN) ===================
+[WARNING STA-0168] unknown field nets.
+Startpoint: u_simd/gen_lane[3].u_pe/u_mul/_20956_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: u_simd/gen_lane[3].u_pe/u_mul/_20827_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     1.462    1.462   clock network delay (propagated)
+            0.061    0.000    1.462 ^ u_simd/gen_lane[3].u_pe/u_mul/_20956_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.002    0.035    0.299    1.761 ^ u_simd/gen_lane[3].u_pe/u_mul/_20956_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.035    0.000    1.761 ^ u_simd/gen_lane[3].u_pe/u_mul/_10791_/B (sky130_fd_sc_hd__and2_0)
+   0.002    0.048    0.106    1.867 ^ u_simd/gen_lane[3].u_pe/u_mul/_10791_/X (sky130_fd_sc_hd__and2_0)
+            0.048    0.000    1.867 ^ u_simd/gen_lane[3].u_pe/u_mul/_20827_/D (sky130_fd_sc_hd__dfxtp_1)
+                              1.867   data arrival time
+
+                     0.000    0.000   clock clk (rise edge)
+                     1.510    1.510   clock network delay (propagated)
+                     0.000    1.510   clock reconvergence pessimism
+                              1.510 ^ u_simd/gen_lane[3].u_pe/u_mul/_20827_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.029    1.481   library hold time
+                              1.481   data required time
+---------------------------------------------------------------------------
+                              1.481   data required time
+                             -1.867   data arrival time
+---------------------------------------------------------------------------
+                              0.386   slack (MET)
+
+
+================ CTS COMPLETE ================

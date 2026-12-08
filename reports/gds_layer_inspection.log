@@ -1,0 +1,45 @@
+========== GDS INFORMATION ==========
+DBU: 0.001
+Cells: 124
+Top: nova_gpu_top
+Bounding box: (0,0;2417760,2417760)
+
+========== RECURSIVE SHAPE COUNTS ==========
+Layer = 64 Datatype = 16 Shapes = 777198
+Layer = 122 Datatype = 16 Shapes = 777198
+Layer = 68 Datatype = 16 Shapes = 1644128
+Layer = 68 Datatype = 5 Shapes = 1644120
+Layer = 78 Datatype = 44 Shapes = 823664
+Layer = 93 Datatype = 44 Shapes = 895722
+Layer = 64 Datatype = 20 Shapes = 820472
+Layer = 94 Datatype = 20 Shapes = 895722
+Layer = 67 Datatype = 20 Shapes = 3900994
+Layer = 81 Datatype = 4 Shapes = 820472
+Layer = 68 Datatype = 20 Shapes = 5027589
+Layer = 67 Datatype = 44 Shapes = 10086377
+Layer = 64 Datatype = 5 Shapes = 777194
+Layer = 64 Datatype = 59 Shapes = 801770
+Layer = 83 Datatype = 44 Shapes = 1139960
+Layer = 236 Datatype = 0 Shapes = 200749
+Layer = 65 Datatype = 20 Shapes = 715602
+Layer = 95 Datatype = 20 Shapes = 205340
+Layer = 66 Datatype = 20 Shapes = 1156723
+Layer = 66 Datatype = 44 Shapes = 5615522
+Layer = 65 Datatype = 44 Shapes = 150500
+Layer = 67 Datatype = 5 Shapes = 1047937
+Layer = 67 Datatype = 16 Shapes = 1136333
+Layer = 235 Datatype = 4 Shapes = 1
+Layer = 68 Datatype = 44 Shapes = 1220284
+Layer = 69 Datatype = 20 Shapes = 1686003
+Layer = 69 Datatype = 44 Shapes = 410859
+Layer = 70 Datatype = 20 Shapes = 453118
+Layer = 70 Datatype = 44 Shapes = 344628
+Layer = 71 Datatype = 20 Shapes = 65727
+Layer = 71 Datatype = 44 Shapes = 15383
+Layer = 72 Datatype = 20 Shapes = 271
+Layer = 81 Datatype = 14 Shapes = 1
+Layer = 69 Datatype = 16 Shapes = 804
+Layer = 70 Datatype = 16 Shapes = 382
+
+Total recursive shapes: 45258747
+========== INSPECTION COMPLETE ==========

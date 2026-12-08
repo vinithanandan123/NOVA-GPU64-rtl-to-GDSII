@@ -1,0 +1,28 @@
+OpenROAD 26Q4-3-geb752b2f90 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /home/vinith/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /home/vinith/OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO IFP-0107] Defining die area using utilization: 35.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (20.000, 20.000) snapped to (20.240, 21.760).
+[INFO IFP-0001] Added 873 rows of 5168 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 2417.755 2417.755 ) um
+[INFO IFP-0101] Core BBox: ( 20.240 21.760 ) ( 2397.520 2396.320 ) um
+[INFO IFP-0102] Core area:                      5644993.997 um^2
+[INFO IFP-0103] Total instances area:           1978804.080 um^2
+[INFO IFP-0104] Effective utilization:                0.351
+[INFO IFP-0105] Number of instances:                 190386
+[INFO TAP-0004] Inserted 1746 endcaps.
+[INFO TAP-0005] Inserted 75250 tapcells.
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 8800
+[INFO PPL-0002] Number of I/O             593
+[INFO PPL-0003] Number of I/O w/sink      591
+[INFO PPL-0004] Number of I/O w/o sink    2
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 745589.06 um.
+================ FLOORPLAN COMPLETE ================
+Design area 2079511 um^2 37% utilization.
